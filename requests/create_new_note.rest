@@ -7,6 +7,15 @@ Content-Type: application/json
 }
 
 ###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "lol",
+    "important": true
+}
+
+###
 PUT http://localhost:3001/api/notes/69779975b4d81c7e04e3a69a
 Content-Type: application/json
 
