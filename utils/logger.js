@@ -1,9 +1,13 @@
 const info = (...params) => {
-  console.log(...params)
+  if (process.env.NODE_ENV !== 'test') {
+    console.log('Log: ', ...params)
+  }
 }
 
 const error = (...params) => {
-  console.error(...params)
+  if (process.env.NODE_ENV !== 'test') {
+    console.error('Log: ', ...params)
+  }
 }
 
 module.exports = { info, error }

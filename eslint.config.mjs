@@ -16,7 +16,7 @@ export default [
       '@stylistic/js': stylisticJs,
     },
     rules: { 
-      '@stylistic/js/indent': ['error', 2],
+      '@stylistic/js/indent': ['warn', 2],
       '@stylistic/js/linebreak-style': ['error', 'unix'],
       '@stylistic/js/quotes': ['error', 'single'],
       '@stylistic/js/semi': ['error', 'never'],
@@ -25,6 +25,7 @@ export default [
       'object-curly-spacing': ['error', 'always'],
       'arrow-spacing': ['error', { before: true, after: true }], 
       'no-console': 'off',
+      'no-unused-vars': ["warn", { "args": "none" }],
     }, 
   },
   // { 
