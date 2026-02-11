@@ -4,6 +4,7 @@ const config = require('./utils/config')
 const logger = require('./utils/logger')
 const middleware = require('./utils/middleware')
 const notesRouter = require('./controllers/notes')
+const usersRouter = require('./controllers/users')
 
 // const cors = require('cors')
 const app = express()
@@ -35,6 +36,7 @@ app.use(middleware.requestLogger)
 // })
 
 app.use('/api/notes', notesRouter)
+app.use('/api/users', usersRouter)
 
 app.use(middleware.unknownEndpoint)
 // this has to be the last loaded middleware, also all the routes should be registered before this!
