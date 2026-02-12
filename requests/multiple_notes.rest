@@ -11,3 +11,23 @@ Content-Type: application/json
     "content": "VSCode testing 3 json",
     "important": true
 }
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "User id of the note creator is at the start sent along the request",
+    "important": true,
+    "userId": "698ca5fc3e14d9bae1dbc159"
+}
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "The existing code and tests need to be changed when user is adder to system",
+    "important": true,
+    "userId": "698ca5fc3e14d9bae1dbc159"
+}
