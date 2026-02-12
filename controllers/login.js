@@ -22,7 +22,12 @@ loginRouter.post('/', async (request, response) => {
     id: user._id,
   }
 
-  const token = jwt.sign(userForToken, process.env.SECRET)
+  // token expires in 5*60*60 seconds, that is, in 5 hours
+  const token = jwt.sign(
+    userForToken,
+    process.env.SECRET,
+    { expiresIn: 5*60*60 }
+  )
 
   response
     .status(200)
