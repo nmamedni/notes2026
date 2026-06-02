@@ -42,3 +42,14 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1sd
     "important": true,
     "userId": "698ca5fc3e14d9bae1dbc159"
 }
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1sdXVra2FpIiwiaWQiOiI2OThjYTVmYzNlMTRkOWJhZTFkYmMxNTkiLCJpYXQiOjE3ODAzMjQyNzEsImV4cCI6MTc4MDM0MjI3MX0.X9fMMRpHLzDHwGK08kNEVcJ4HFQWtLZPW1UoZTemajo
+
+{
+    "content": "Single page apps use token based auth N3",
+    "important": true,
+    "userId": "698ca5fc3e14d9bae1dbc159"
+}
